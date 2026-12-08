@@ -318,8 +318,8 @@ This project intentionally keeps tool behavior in code. For any new tool PR:
 ## Continuous Integration
 
 GitHub Actions runs static quality checks through the npm-locked `prek` hook
-runner, then runs smoke tests on Fedora 44 and 45. Fedora 43 remains in
-the matrix temporarily during the required-check transition.
+runner, then runs smoke tests on a matrix of supported Fedora versions
+(currently Fedora 44 and 45).
 
 **Triggers:**
 

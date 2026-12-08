@@ -58,8 +58,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - fedora_image: "fedora:43"
-            fedora_label: fedora43
           - fedora_image: "fedora:44"
             fedora_label: fedora44
           - fedora_image: "fedora:45"
