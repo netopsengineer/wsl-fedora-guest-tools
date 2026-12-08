@@ -62,6 +62,8 @@ jobs:
             fedora_label: fedora43
           - fedora_image: "fedora:44"
             fedora_label: fedora44
+          - fedora_image: "fedora:45"
+            fedora_label: fedora45
     container:
       image: ${{ matrix.fedora_image }}
     timeout-minutes: 10
