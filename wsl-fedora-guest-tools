@@ -1082,7 +1082,7 @@ claude_update() {
 	fi
 
 	# Treat "up to date" from the updater as success, even if the version string does not change.
-	if [[ -n "${LAST_CMD_OUT}" ]] && printf '%s' "${LAST_CMD_OUT}" | grep -qiE 'up to date|already up[ -]?to[ -]?date'; then
+	if [[ -n "${LAST_CMD_OUT}" ]] && grep -qiE 'up to date|already up[ -]?to[ -]?date' <<<"${LAST_CMD_OUT}"; then
 		up_to_date=1
 	fi
 
